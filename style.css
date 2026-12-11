@@ -1,0 +1,214 @@
+/* Elegant Personal Portfolio */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background: #f7f3ed;
+    color: #263445;
+    line-height: 1.8;
+}
+
+/* Navigation */
+
+header {
+    background: #263445;
+    padding: 22px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #e8c9a0;
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e8c9a0;
+}
+
+/* Main Section */
+
+main {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 30px;
+}
+
+.hero {
+    text-align: center;
+    background: #fffdf9;
+    padding: 65px 45px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(38, 52, 69, 0.08);
+}
+
+.welcome {
+    color: #a78355;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+h1 span {
+    color: #b28a5c;
+}
+
+.hero h2 {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: normal;
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 700px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #626262;
+    line-height: 1.9;
+}
+
+/* Profile Photo */
+
+.profile-photo {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 120px 120px 15px 15px;
+    display: block;
+    margin: 35px auto 0;
+    border: 5px solid #f0e5d7;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .profile-photo {
+        width: 200px;
+        height: 250px;
+    }
+}
+/* Skills and Education Cards */
+
+.education-card {
+    background: #f7f1e8;
+    border: 1px solid #e8d8c3;
+    border-radius: 14px;
+    padding: 30px;
+    margin: 25px auto;
+    max-width: 650px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(38, 52, 69, 0.10);
+}
+
+.education-card h2 {
+    color: #a78355;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    font-family: Arial, sans-serif;
+    color: #626262;
+    margin: 8px 0;
+}
+/* Professional Footer */
+
+.site-footer {
+    background: #263445;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.site-footer h2 {
+    color: #e8c9a0;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.site-footer p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #e8e2d9;
+    margin: 8px 0;
+}
+/* Contact Section */
+
+.contact-section {
+    margin-top: 40px;
+    border:1px solid #e8d8c3;
+    background: #fffaf3;
+}
+
+.contact-section .description{
+    margin-bottom: 25px;s
+}
